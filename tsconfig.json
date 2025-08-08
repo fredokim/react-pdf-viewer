@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "strict": true,
+    "jsx": "react-jsx",
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@types/*": ["src/@types/*"],
+      "@core/*": ["src/@core/*"],
+      "@modules/*": ["src/modules/*"],
+      "@components/*": ["src/@core/components/*"],
+      "@utils/*": ["src/@core/utils/*"],
+      "@const/*": ["src/@core/const/*"]
+    },
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"]
+}

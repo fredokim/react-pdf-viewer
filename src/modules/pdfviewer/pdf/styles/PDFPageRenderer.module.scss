@@ -1,0 +1,11 @@
+.pdf-page {
+  position: relative;
+  margin: 16px 0;
+}
+.overlay-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;           /* PDF <canvas> 위 */
+  pointer-events: none; /* 부모는 이벤트 차단 */
+}

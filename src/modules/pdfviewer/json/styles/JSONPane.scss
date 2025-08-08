@@ -1,0 +1,7 @@
+.json-pane {
+  flex: 1;               /* 부모 .right-pane 안에서 남은 높이를 채움 */
+  overflow-y: auto;      /* 내부 세로 스크롤 */
+  padding: 0.5rem;
+  background: #fafafa;
+}
+

@@ -1,0 +1,41 @@
+.overlay-block {
+  position: absolute;
+  pointer-events: auto;
+  box-sizing: border-box;
+  cursor: pointer;  
+    transition: all 0.1s ease;  /* 부드러운 hover 애니메이션 */
+  transform-origin: center; /* 중앙을 기준으로 확대 */
+}
+
+// .overlayBlock {
+//   position: absolute;
+//   pointer-events: auto;       /* 반드시 필요 */
+//   z-index: 10;                /* PDF 위에 떠 있도록 충분히 높게 */
+//   cursor: pointer;            /* 마우스 커서가 포인터로 */
+//   transition: all 0.1s ease;  /* 부드러운 hover 애니메이션 */
+//   transform-origin: center; /* 중앙을 기준으로 확대 */
+// }
+
+
+// .selected {
+//   background-color: rgba(255, 255, 0, 0.3); // 진한 노랑
+//   border: 2px solid #ffaa00; // 진한 오렌지
+//   transform: scaleX(1.2) scaleY(1.5);  
+// }
+
+// .hovered {
+//   background-color: rgba(255, 255, 0, 0.15); // 연한 노랑
+//   border: 1px dashed #ffcc66; // 부드러운 주황 점선
+//   transform: scaleX(1.2) scaleY(1.5);  
+// }
+
+
+.overlay-block--hovered {   background-color: rgba(255, 255, 0, 0.15); // 연한 노랑
+  border: 1px dashed #ffcc66; // 부드러운 주황 점선
+  transform: scaleX(1.2) scaleY(1.5);  }
+.overlay-block--selected {  background-color: rgba(255, 255, 0, 0.3); // 진한 노랑
+  border: 2px solid #ffaa00; // 진한 오렌지
+  transform: scaleX(1.2) scaleY(1.5);   }
+
+
+

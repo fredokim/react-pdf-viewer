@@ -1,0 +1,44 @@
+.json-list-item {
+  padding-left: 1em;
+  margin: 0.2em 0;
+}
+
+.json-item {
+   padding: 0.25rem 0.5rem;
+  margin-bottom: 0.25rem;
+  border-radius: 4px;
+   cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.selected {
+  background-color: #fff3cd;
+  border-left: 3px solid #ffc107;
+}
+
+.hovered {
+  background-color: #ffc107;
+}
+
+.json-text {
+ font-size: 1em;
+  margin: 0.2em 0;
+}
+
+.json-section-header {
+   font-size: 1.5em;      // 원하는 크기
+  font-weight: bold;
+  margin: 0.5em 0;
+}
+
+.json-list-item {
+  padding-left: 1em;
+  margin: 0.2em 0;
+}
+
+.json-picture {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-top: 6px;
+}
